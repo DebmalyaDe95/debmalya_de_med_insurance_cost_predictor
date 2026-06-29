@@ -1,0 +1,48 @@
+# Medical Insurance Cost Prediction
+
+This project predicts individual medical insurance charges based on patient data using regression models. It explores multiple algorithms and recommends the best-performing one (Gradient Boosting).
+
+## Dataset
+- **Source:** Worksheet in Medical Insurance cost prediction.csv
+- **Features:** age, sex, bmi, children, smoker, region
+- **Target:** charges (medical insurance cost)
+
+## Workflow
+1. **Data Loading & Exploration**
+   - Import libraries (pandas, numpy, matplotlib, seaborn, sklearn)
+   - Inspect dataset with `.head()`, `.info()`, `.describe()`
+
+2. **Exploratory Data Analysis (EDA)**
+   - Visualize distributions
+   - Correlation analysis
+   - Identify skewness and outliers
+
+3. **Data Cleaning**
+   - Handle missing values
+   - Treat outliers (retain meaningful ones)
+
+4. **Preprocessing**
+   - Encode categorical variables
+   - Scale numerical features
+
+5. **Model Building**
+   - Linear Regression
+   - Decision Tree
+   - Random Forest
+   - SVR
+   - KNN
+   - Gradient Boosting (tuned)
+
+6. **Evaluation**
+   - Metrics: MAE, MSE, RMSE, R², Adjusted R²
+   - Compare train/test scores to check overfitting
+
+7. **Hyperparameter Tuning**
+   - GridSearchCV applied to Gradient Boosting
+   - Best parameters documented
+
+8. **Model Comparison**
+   - Gradient Boosting selected as best model
+
+9. **Deployment**
+   - Streamlit app (`app.py`) for user input and prediction
